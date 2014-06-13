@@ -5,7 +5,6 @@ For display more one disk you need create a customexec.conf file inside adding t
 ` /etc/systemd/system/hddtemp.service.d/customexec.conf`
 
     [Service]
-    ExecStart=
     ExecStart=/usr/bin/hddtemp -dF /dev/sda /dev/sdb /dev/sdc
 
 `# systemctl --system daemon-reload`
