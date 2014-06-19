@@ -8,6 +8,10 @@ This extension supports GNOME Shell 3.12 _(For check other versions modify "shel
 
 ![App](https://raw.github.com/UshakovVasilii/gnome-shell-extension-freon/master/img/panel_menu.jpg)
 
+# Preferences
+
+![Prefs](https://raw.github.com/UshakovVasilii/gnome-shell-extension-freon/master/img/prefs-1.jpg)
+
 # Installation
 
 ## Installation from git
