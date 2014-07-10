@@ -1,4 +1,4 @@
-# ![App icon](https://raw.github.com/UshakovVasilii/gnome-shell-extension-freon/master/img/sensors-temperature-symbolic.png) freon
+# ![App icon](https://raw.github.com/UshakovVasilii/gnome-shell-extension-freon/master/img/freon-gpu-temperature-symbolic.png) freon
 
 Freon is forked from [gnome-shell-extension-sensors](https://github.com/xtranophilist/gnome-shell-extension-sensors). Freon is an extension for displaying CPU temperature, HDD/SSD temperature, video card temperature (Nvidia/Catalyst), voltage and fan RPM in GNOME Shell.
 
