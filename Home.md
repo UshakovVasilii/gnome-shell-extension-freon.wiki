@@ -10,7 +10,7 @@ This extension supports GNOME Shell 3.12 _(For check other versions modify "shel
 
 # Preferences
 
-![Prefs](https://raw.github.com/UshakovVasilii/gnome-shell-extension-freon/master/img/prefs-1.jpg)
+![Prefs](https://raw.github.com/UshakovVasilii/gnome-shell-extension-freon/master/img/prefs-1.png)
 
 # Installation
 
