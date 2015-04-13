@@ -7,3 +7,4 @@
 ### video card temperature
 * **nvidia-settings** from NVIDIA
 * **aticonfig** from Catalyst
+* `optirun nvidia-smi -L` and `optirun nvidia-smi -q -d TEMPERATURE` commands for [Bumblebee](https://wiki.archlinux.org/index.php/Bumblebee) & NVIDIA
