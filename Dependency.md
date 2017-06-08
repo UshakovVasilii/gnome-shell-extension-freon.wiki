@@ -8,3 +8,17 @@
 * **nvidia-settings** from NVIDIA
 * **aticonfig** from Catalyst
 * `optirun nvidia-smi -L` and `optirun nvidia-smi -q -d TEMPERATURE` commands for [Bumblebee](https://wiki.archlinux.org/index.php/Bumblebee) & NVIDIA
+
+## For maintainers
+
+required:
+* `lm_sensors`
+* `gnome-shell`
+
+optional:
+* `udisks2` - backend for S.M.A.R.T. temperature sensors
+* `hddtemp` and `gnu-netcat` - disk monitoring alternative
+* `nvidea` - NVIDEA card
+*  `catalyst`- AMD card
+*  `bumblebee` and `nvidea` for NVIDEA optimus
+
