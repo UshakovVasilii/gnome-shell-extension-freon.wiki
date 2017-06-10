@@ -1,8 +1,10 @@
 # ![App icon](https://raw.github.com/UshakovVasilii/gnome-shell-extension-freon/master/img/freon-gpu-temperature-symbolic.png) freon
 
-Freon is a fork of [gnome-shell-extension-sensors](https://github.com/xtranophilist/gnome-shell-extension-sensors), a GNOME Shell extension for displaying the temperatures of your CPU, storage drives, and video card, and the speed and voltage of your fans.
+Freon is a fork of [gnome-shell-extension-sensors](https://github.com/xtranophilist/gnome-shell-extension-sensors),a GNOME Shell extension for displaying the temperature of your CPU, hard disk, solid state, and video card (NVIDIA, Catalyst, and Bumblebee supported), as well as power supply voltage, and fan speed. You can choose which HDD/SSD or other devices to include, what temperature units to use, and how often to refresh the sensors readout, and they will appear in the GNOME Shell top bar. For the GPU temperature, you may need to install the vendor's driver for best results.
 
 This extension supports GNOME Shell 3.12+ _(To check other versions, modify "shell-version" in "metadata.json")_
+
+**NOTE:** Freon relies on lm_sensors. You must run `sensors-detect` before Freon will be able to detect and display hardware temperatures. The default options for sensors-detect are safe for most systems; however, there is a small, but non-zero chance of causing hardware damage or a kernel panic. [See the discussion on their GitHub](https://github.com/groeck/lm-sensors/issues/17).
 
 ***
 
