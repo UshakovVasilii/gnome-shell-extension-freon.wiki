@@ -2,12 +2,12 @@
 
 usually gap caused by bad sensor in lm_sensors.
 To solve problem you need ignore bad sensor in sensors config.
-Something like create file /etc/sensors.d/i8k.conf
+Something like create file /etc/sensors.d/i8k
 ```
 chip "i8k-virtual-0"
     ignore fan1
 ```
-or
+or /etc/sensors.d/iwlwifi
 ```
 chip "iwlwifi-virtual-0"
     ignore temp1
