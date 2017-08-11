@@ -10,5 +10,5 @@ chip "i8k-virtual-0"
 or
 ```
 chip "iwlwifi-virtual-0"
-	ignore temp1
+    ignore temp1
 ```
