@@ -7,3 +7,8 @@ Something like create file /etc/sensors.d/i8k.conf
 chip "i8k-virtual-0"
     ignore fan1
 ```
+or
+```
+chip "iwlwifi-virtual-0"
+	ignore temp1
+```
