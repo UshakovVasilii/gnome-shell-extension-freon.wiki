@@ -1,5 +1,5 @@
 ###  CPU temperature, voltage and fan RPM
-* **lm_sensors** - command `sensors`
+* **lm_sensors** - command `sensors`, [wiki](https://wiki.archlinux.org/index.php/lm_sensors)
 
 ### Disk temperature
 * **hddtemp** and **gnu-netcat** - command like `nc localhost 7634` or **udisks2**
