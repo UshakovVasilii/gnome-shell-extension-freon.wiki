@@ -18,7 +18,6 @@ required:
 optional:
 * `udisks2` - backend for S.M.A.R.T. temperature sensors
 * `hddtemp` and `gnu-netcat` - disk monitoring alternative
-* `nvidea` - NVIDEA card
+* `nvidia` - NVIDIA card
 *  `catalyst`- AMD card
-*  `bumblebee` and `nvidea` for NVIDEA optimus
-
+*  `bumblebee` and `nvidia` for NVIDIA Optimus
