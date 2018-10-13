@@ -17,3 +17,7 @@ Something like create file `/etc/sensors.d/iwlwifi`
 chip "iwlwifi-virtual-0"
     ignore temp1
 ```
+
+# S.M.A.R.T. for Udisks2 disabled after reboot
+
+You need to enable S.M.A.R.T. in BIOS
