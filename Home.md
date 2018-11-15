@@ -4,7 +4,7 @@ Freon is a fork of [gnome-shell-extension-sensors](https://github.com/xtranophil
 
 This extension supports GNOME Shell 3.12+ _(To check other versions, modify "shell-version" in "metadata.json")_
 
-**NOTE:** Freon relies on lm_sensors. You must run `sensors-detect` before Freon will be able to detect and display hardware temperatures. The default options for sensors-detect are safe for most systems; however, there is a small, but non-zero chance of causing hardware damage or a kernel panic. [See the discussion on their GitHub](https://github.com/groeck/lm-sensors/issues/17).
+**NOTE:** Freon relies on lm_sensors. You must run `sensors-detect` before Freon will be able to detect and display hardware temperatures. To see GPU temperatures, you will also need the driver and related packages from your GPU's vendor -- see [the list of dependencies](Dependency).
 
 ***
 
@@ -16,7 +16,7 @@ This extension supports GNOME Shell 3.12+ _(To check other versions, modify "she
 
 # Installation
 
-First install the [dependencies](Dependency).
+Again, first install the [dependencies](Dependency).
 
 ## Installation from git
 
