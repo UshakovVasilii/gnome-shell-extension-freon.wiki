@@ -1,23 +1,22 @@
+### GNOME
+
+This is a GNOME Shell extension, so of course you need **gnome-shell** installed. For packagers, you probably also want to require **gnome-shell-extension-common**. Check the `shell-version` property in Freon's [`metadata.json`](https://github.com/UshakovVasilii/gnome-shell-extension-freon/blob/master/freon%40UshakovVasilii_Github.yahoo.com/metadata.json) file to see the minimum version of GNOME Shell required.
+
 ###  CPU temperature, voltage and fan RPM
-* **lm_sensors** - command `sensors`, [wiki](https://wiki.archlinux.org/index.php/lm_sensors)
 
-### Disk temperature
-* **hddtemp** and **gnu-netcat** - command like `nc localhost 7634` or **udisks2**
+Required: **lm_sensors** -- which provides the commands `sensors` and `sensors-detect`. Before using either Freon or lm_sensors directly, you need to run `sensors-detect`, which runs a scan to see what hardware sensors are available. Afterward, the `sensors` command shows a snapshot of the current CPU core temperatures and other information; Freon uses this to display CPU and fan info. See their [official website](https://hwmon.wiki.kernel.org/lm_sensors), if you want to learn more about how lm_sensors itself works. The [Arch wiki](https://wiki.archlinux.org/index.php/lm_sensors) may be useful too.
 
-### video card temperature
-* **nvidia-settings** from NVIDIA
-* **aticonfig** from Catalyst
-* `optirun nvidia-smi -L` and `optirun nvidia-smi -q -d TEMPERATURE` commands for [Bumblebee](https://wiki.archlinux.org/index.php/Bumblebee) & NVIDIA
+### Disk/SSD temperature
 
-## For maintainers
+For hard drives, you have a couple options:
 
-required:
-* `lm_sensors`
-* `gnome-shell`
+* **udisks2** provides a backend for getting the device's SMART data. This is the default in Freon.
+* or, alternatively, both **hddtemp** and **gnu-netcat** -- so that you can run a command like `nc localhost 7634`
 
-optional:
-* `udisks2` - backend for S.M.A.R.T. temperature sensors
-* `hddtemp` and `gnu-netcat` - disk monitoring alternative
-* `nvidia` - NVIDIA card
-*  `catalyst`- AMD card
-*  `bumblebee` and `nvidia` for NVIDIA Optimus
+### Graphics card temperature
+
+The dependency here depends on which graphics card you have in your computer... You should only need one of these options:
+
+* For regular Nvidia GeForce cards, you need the **nvidia-settings** application, which requires and is normally provided with their proprietary driver. Unfortunately, Nouveau won't work.
+* For Nvidia Optimus cards, which are a hybrid of Nvidia and Intel graphics devices, you will need the the normal Nvidia driver *plus* **bumblebee**, which allows commands like `optirun nvidia-smi -L` and `optirun nvidia-smi -q -d TEMPERATURE`. See the [Bumblebee home page](https://www.bumblebee-project.org/) and/or the [Arch wiki](https://wiki.archlinux.org/index.php/Bumblebee) for more information about how Optimus and Bumblebee work on Linux.
+* For AMD Radeon cards, you need **aticonfig** from the AMD Catalyst suite.
