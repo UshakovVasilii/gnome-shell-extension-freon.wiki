@@ -11,7 +11,7 @@ Required: **lm_sensors** -- which provides the commands `sensors` and `sensors-d
 For hard drives, you have a couple options:
 
 * **udisks2** provides a backend for getting the device's SMART data. This is the default in Freon.
-* or, alternatively, both **hddtemp** and **gnu-netcat** -- so that you can run a command like `nc localhost 7634`
+* or, alternatively, both **hddtemp** and **gnu-netcat** -- so that you can run a command like `nc localhost 7634`. Using this method, you will need to [enable the hddtemp daemon](Hddtemp).
 
 ### Graphics card temperature
 
