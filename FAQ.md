@@ -19,7 +19,7 @@ chip "iwlwifi-virtual-0"
 ```
 The file must also be readable for all, so check file permissions, and if necessary:
 
-chmod a+r /etc/sensors.d/iwlwifi
+`chmod a+r /etc/sensors.d/iwlwifi`
 
 # S.M.A.R.T. for Udisks2 disabled after reboot
 
