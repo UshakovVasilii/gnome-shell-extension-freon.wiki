@@ -4,7 +4,7 @@ This is a GNOME Shell extension, so of course you need **gnome-shell** installed
 
 ###  CPU temperature, voltage and fan RPM
 
-Required: **lm_sensors** -- which provides the commands `sensors` and `sensors-detect`. Before using either Freon or lm_sensors directly, you need to run `sensors-detect`, which runs a scan to see what hardware sensors are available. Afterward, the `sensors` command shows a snapshot of the current CPU core temperatures and other information; Freon uses this to display CPU and fan info. See their [official website](https://hwmon.wiki.kernel.org/lm_sensors), if you want to learn more about how lm_sensors itself works. The [Arch wiki](https://wiki.archlinux.org/index.php/lm_sensors) may be useful too.
+Required: **lm_sensors** -- which provides the commands `sensors` and `sensors-detect`. Before using either Freon or lm_sensors directly, you need to run `sensors-detect`, which runs a scan to see what hardware sensors are available. Afterward, the `sensors` command shows a snapshot of the current CPU core temperatures and other information; Freon uses this to display CPU and fan info. See their [official website](https://hwmon.wiki.kernel.org/lm_sensors), if you want to learn more about how lm_sensors itself works. The [Arch wiki](https://wiki.archlinux.org/index.php/lm_sensors) may be useful too. [EGO-36](https://github.com/UshakovVasilii/gnome-shell-extension-freon/releases/tag/EGO-36) use lm_sensors version `3.5.0` or higher.
 
 ### Disk/SSD temperature
 
