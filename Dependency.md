@@ -11,7 +11,7 @@ Required: **lm_sensors** -- which provides the commands `sensors` and `sensors-d
 For storage devices, you have more options. Hard disks and solid state drives connected by SATA or IDE can use any of the following:
 
 * **udisks2**, which provides a backend for getting the device's SMART data. This is the default in Freon.
-* **smartctl**, another option for accessing native SMART data.
+* **smartctl** from smartmontools, another option for accessing native SMART data.
 * or, alternatively, both **hddtemp** and **gnu-netcat** -- so that you can run a command like `nc localhost 7634`. Using this method, you will need to [enable the hddtemp daemon](Hddtemp).
 
 Solid state storage devices connected by NVMe can use **nvme-cli**.
