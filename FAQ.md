@@ -24,3 +24,33 @@ The file must also be readable for all, so check file permissions, and if necess
 # S.M.A.R.T. for Udisks2 disabled after reboot
 
 You need to enable S.M.A.R.T. in BIOS
+
+# How do I rename sensors in the list?
+Sensors can be renamed by modifying the file `/etc/sensors3.conf` or preferably in a seperate file, such as `/etc/sensors.d/custom.conf` (see [this](https://github.com/UshakovVasilii/gnome-shell-extension-freon/issues/160#issuecomment-585907160) comment).
+
+First you need to identify the "raw" sensor name. This is achieved by running the command `sensors -u`. Below is an example of the output. 
+```
+>> sensors -u
+nct6791-isa-0290
+Adapter: ISA adapter
+AUXTIN2:
+  temp5_input: 26.000
+  temp5_type: 4.000
+  temp5_offset: 0.000
+```
+The above specifies that the sensor `temp5` is labeled `AUXTIN2`. If we want to rename this, we write to `/etc/sensors.d/custom.conf`:
+```
+chip "nct6791-isa-0290"
+    label temp4 "My New Label"
+```
+**Note:** that `_input` is note included in the raw sensors name.  
+Save the file, and Freon should update it's label automatically.
+
+
+# How do I hide sensors from the list? 
+Perform the same actions as described above, but instead of `label` use `ignore`: 
+```
+chip "nct6791-isa-0290"
+    ignore temp4
+```
+
