@@ -43,7 +43,8 @@ The above specifies that the sensor `temp5` is labeled `AUXTIN2`. If we want to 
 chip "nct6791-isa-0290"
     label temp4 "My New Label"
 ```
-**Note:** that `_input` is note included in the raw sensors name.  
+**Note:** that `_input` is not included in the raw sensors name.
+
 Save the file, and Freon should update it's label automatically.
 
 
