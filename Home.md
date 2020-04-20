@@ -22,6 +22,7 @@ Again, first install the [dependencies](Dependency).
 
     git clone https://github.com/UshakovVasilii/gnome-shell-extension-freon.git
     cd gnome-shell-extension-freon
+    glib-compile-schemas freon@UshakovVasilii_Github.yahoo.com/schemas/
     mkdir -p ~/.local/share/gnome-shell/extensions
     cp -r freon@UshakovVasilii_Github.yahoo.com ~/.local/share/gnome-shell/extensions/.
 
