@@ -37,3 +37,7 @@ https://extensions.gnome.org/extension/841/freon/
 ``` bash
 sudo dnf install gnome-shell-extension-freon
 ```
+## Installation from Debian packages
+``` bash
+sudo apt install  gnome-shell-extension-freon
+```
