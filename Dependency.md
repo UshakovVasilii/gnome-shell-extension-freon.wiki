@@ -1,3 +1,11 @@
+### tl;dr
+
+#### Fedora
+
+```bash
+sudo dnf -y install lm_sensors
+```
+
 ### GNOME
 
 This is a GNOME Shell extension, so of course you need **gnome-shell** installed. For packagers, you probably also want to require **gnome-shell-extension-common**. Check the `shell-version` property in Freon's [`metadata.json`](https://github.com/UshakovVasilii/gnome-shell-extension-freon/blob/master/freon%40UshakovVasilii_Github.yahoo.com/metadata.json) file to see the minimum version of GNOME Shell required.
