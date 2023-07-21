@@ -3,7 +3,11 @@
 #### Fedora
 
 ```bash
+# Install dependencies
 sudo dnf -y install lm_sensors
+
+# Running sensors-detect is required to make freon work
+sudo sensors-detect
 ```
 
 ### GNOME
