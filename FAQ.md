@@ -55,3 +55,9 @@ chip "nct6791-isa-0290"
     ignore temp4
 ```
 
+# How do I deselect a sensor which does not exist anymore?
+Sensors can be selected to display the value in the top bar. Previously selected sensors which don't exist anymore in the system appear as "⚠" in the top bar.
+
+Since it's not possible to deselect the missing sensor, one is apparently stuck with the warning sign.
+
+Selecting one of the available sensors re-checks the configuration and the warning sign is gone.
