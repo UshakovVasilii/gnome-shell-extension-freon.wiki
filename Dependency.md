@@ -34,4 +34,4 @@ The dependency here depends on which graphics card you have in your computer... 
 
 * For regular Nvidia GeForce cards, you need the **nvidia-smi** application, which requires and is normally provided with their proprietary driver. Unfortunately, Nouveau won't work.
 * For Nvidia Optimus cards, which are a hybrid of Nvidia and Intel graphics devices, you will need the the normal Nvidia driver *plus* **bumblebee**, which allows commands like `optirun nvidia-smi -L` and `optirun nvidia-smi -q -d TEMPERATURE`. See the [Bumblebee home page](https://www.bumblebee-project.org/) and/or the [Arch wiki](https://wiki.archlinux.org/index.php/Bumblebee) for more information about how Optimus and Bumblebee work on Linux.
-* For AMD Radeon cards, you need **aticonfig** from the AMD Catalyst suite.
+* For AMD Radeon cards, you need nothing more than **lm-sensors** to be installed. You should not use the “Catalyst” option which is for the obsolete fglrx driver, unless you are the last man standing with that driver because of a specific niche need.
