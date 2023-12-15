@@ -7,7 +7,17 @@
 sudo dnf -y install lm_sensors
 
 # Running sensors-detect is required to make freon work
-sudo sensors-detect
+sudo sensors-detect --auto
+```
+
+#### Debian & Ubuntu
+
+```bash
+# Install dependencies
+sudo apt install lm-sensors
+
+# Running sensors-detect is required to make freon work
+sudo sensors-detect --auto
 ```
 
 ### GNOME
